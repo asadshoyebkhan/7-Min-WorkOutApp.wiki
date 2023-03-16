@@ -23,7 +23,7 @@ To get started with the app, follow these steps:
 * Build and run the app on an Android device or emulator.
 
 ## Contributing
-We welcome contributions from the community. To contribute to the project, please follow these guidelines:
+I welcome contributions from the community. To contribute to the project, please follow these guidelines:
 
 Fork the repository and create a new branch for your feature or bug fix.
 Make your changes and commit them to your branch.
